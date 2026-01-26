@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Code - Ameek Malhotra</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">Ameek Malhotra</div>
+            <ul class="nav-menu">
+                <li><a href="index.html">About</a></li>
+                <li><a href="publications.html">Publications</a></li>
+                <li><a href="code.html" class="active">Code</a></li>
+                <li><a href="talks.html">Talks</a></li>
+                <li><a href="cv.html">CV</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section class="hero">
+            <h1>Code & Software</h1>
+            <div class="content">
+                <p>
+                    I develop and maintain several open-source software packages for cosmological inference and gravitational wave analysis.
+                    All code is available on <a href="https://github.com/Ameek94" target="_blank">GitHub</a>.
+                </p>
+
+                <h2>Research Software</h2>
+
+                <div class="code-item">
+                    <div class="code-title">Bayesian Optimisation for Cosmology</div>
+                    <div class="code-description">
+                        A machine-learning framework based on Bayesian Optimisation using Gaussian Process regression for 
+                        accelerated cosmological inference. This tool enables parameter estimation and model comparison with 
+                        10-100 times fewer likelihood evaluations compared to traditional methods. Features include:
+                        <ul>
+                            <li>Gaussian Process surrogate modeling of likelihoods</li>
+                            <li>Efficient acquisition strategies for optimal sampling</li>
+                            <li>Integration with cosmological analysis pipelines</li>
+                        </ul>
+                        <div style="margin-top: 1.5rem;">
+                            <img src="plots/BOBE.svg" alt="Bayesian Optimisation Results" style="width: 60%; max-width: 480px; display: block; margin: 0 auto;">
+                            <p style="text-align: center; font-size: 0.9rem; color: #666; margin-top: 0.5rem; font-style: italic;">Comparison of Bayesian Optimisation (BOBE) with traditional MCMC methods. BOBE requires 10-100 times fewer likelihood evaluations while maintaining accuracy in parameter estimation and evidence computations.</p>
+                        </div>
+                    </div>
+                    <div class="code-links">
+                        <a href="https://github.com/Ameek94" target="_blank">GitHub →</a>
+                        <a href="https://arxiv.org/abs/2601.11150" target="_blank">Paper →</a>
+                    </div>
+                </div>
+
+                <div class="code-item">
+                    <div class="code-title">Non-parametric Reconstruction Tools</div>
+                    <div class="code-description">
+                        Python toolkit for non-parametric Bayesian reconstruction of primordial curvature power spectra 
+                        and equation of state evolution from scalar induced gravitational waves. Designed for analysis 
+                        of data from NANOGrav, LISA, and Einstein Telescope.
+                        <div style="margin-top: 1.5rem;">
+                            <img src="plots/SIGW.svg" alt="Scalar Induced Gravitational Waves Reconstruction" style="width: 60%; max-width: 480px; display: block; margin: 0 auto;">
+                            <p style="text-align: center; font-size: 0.9rem; color: #666; margin-top: 0.5rem; font-style: italic;">Non-parametric Bayesian reconstruction of the primordial power spectrum from scalar induced gravitational wave signals, demonstrating the method's ability to recover primordial spectra without assuming specific functional forms.</p>
+                        </div>
+                    </div>
+                    <div class="code-links">
+                        <a href="https://github.com/Ameek94" target="_blank">GitHub →</a>
+                        <a href="https://arxiv.org/abs/2505.22534" target="_blank">Paper →</a>
+                    </div>
+                </div>
+
+                <!-- <div class="code-item">
+                    <div class="code-title">Pulsar Timing Array Analysis</div>
+                    <div class="code-description">
+                        Analysis scripts and tools for characterizing stochastic gravitational wave backgrounds with 
+                        Pulsar Timing Arrays. Includes methods for measuring anisotropies, polarization, and modified 
+                        dispersion relations in the nanohertz gravitational wave regime.
+                    </div>
+                    <div class="code-links">
+                        <a href="https://github.com/Ameek94" target="_blank">GitHub →</a>
+                    </div>
+                </div> -->
+
+                <h2>Technical Skills</h2>
+
+                <div class="code-item">
+                    <div class="code-title">Programming & Tools</div>
+                    <div class="code-description">
+                        <ul>
+                            <li><strong>Languages:</strong> Python, Fortran, Mathematica</li>
+                            <li><strong>Cosmology Tools:</strong> CAMB, Cobaya, enterprise</li>
+                            <li><strong>Machine Learning:</strong> Gaussian Processes, Neural Networks, Symbolic Regression</li>
+                            <li><strong>Computing:</strong> High Performance Computing (HPC), parallel computing</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Ameek Malhotra. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

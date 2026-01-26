@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Build files
+_site/
+.jekyll-cache/
+.jekyll-metadata

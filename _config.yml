@@ -1,0 +1,17 @@
+# Jekyll configuration for GitHub Pages
+# This file is optional but helps with GitHub Pages deployment
+
+# Site settings
+title: Your Name - Academic Website
+description: Personal academic website
+url: "https://yourusername.github.io"
+baseurl: "/repository-name"
+
+# Build settings
+markdown: kramdown
+theme: jekyll-theme-minimal
+
+# Exclude files from the site
+exclude:
+  - README.md
+  - .gitignore
