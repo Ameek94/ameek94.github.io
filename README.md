@@ -11,7 +11,6 @@ This is a personal academic website built for GitHub Pages.
 - `cv.html` - Curriculum Vitae
 - `style.css` - Main stylesheet
 - `CV_Malhotra.pdf` - Full CV (PDF)
-- `Research_Statement_3pg.pdf` - Research statement
 
 ## Setup for GitHub Pages
 
@@ -34,16 +33,6 @@ To personalize your website:
 5. Add your talks and presentations to `talks.html`
 6. Update CV details in `cv.html`
 7. Update contact information and social media links
-
-## Local Testing
-
-To test locally, you can use Python's built-in HTTP server:
-
-```bash
-python3 -m http.server 8000
-```
-
-Then visit `http://localhost:8000` in your browser.
 
 ## License
 
