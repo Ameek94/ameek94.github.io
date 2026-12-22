@@ -1,83 +1,227 @@
 <!DOCTYPE html>
+<!--
+    Plain-Academic by Vasilios Mavroudis
+    Modified by Haoyi Zhou (website-academic)
+    Adapted by Ameek Malhotra
+    Released under the Simplified BSD License/FreeBSD (2-clause) License.
+    https://github.com/mavroudisv/plain-academic
+-->
+
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About - Ameek Malhotra</title>
-    <link rel="stylesheet" href="style.css">
+  <title>Ameek Malhotra</title>
+  <meta name="keywords" content="Ameek Malhotra, Cosmology, Gravitational Waves, Bayesian Inference, Machine Learning, Academia Sinica, Swansea University">
+  <meta name="description" content="Ameek Malhotra's Academic Homepage">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@3.3.6/dist/css/bootstrap.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/jquery@1.12.4/dist/jquery.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@3.3.6/dist/js/bootstrap.min.js"></script>
+
+  <link href="extra.css" rel="stylesheet" type="text/css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css">
 </head>
+
 <body>
-    <nav class="navbar">
-        <div class="container">
-            <div class="nav-brand">Ameek Malhotra</div>
-            <ul class="nav-menu">
-                <li><a href="index.html" class="active">About</a></li>
-                <li><a href="publications.html">Publications</a></li>
-                <li><a href="code.html">Code</a></li>
-                <li><a href="talks.html">Talks</a></li>
-                <li><a href="cv.html">CV</a></li>
-            </ul>
+
+<!-- Navigation -->
+<nav class="navbar navbar-inverse navbar-static-top" role="navigation">
+  <div class="container">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+    </div>
+
+    <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+      <ul class="nav navbar-nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#software">Software</a></li>
+        <li><a href="#background">Background</a></li>
+        <li><a href="cv_long.pdf" target="_blank">CV</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Back to top button -->
+<a id="button" aria-label="Back to top"></a>
+
+<!-- Page Content -->
+<div class="container">
+
+  <div class="row">
+
+    <!-- Sidebar (Right on desktop, Top on mobile) -->
+    <div class="col-md-4 col-md-push-8">
+      <div style="font-family: Tahoma, sans-serif; font-size: 32px;"><b>Ameek Malhotra</b></div><br>
+      <p><b>ameekmalhotra [at] as.edu.tw</b></p>
+      <p>
+        ASIoP Junior Fellow<br>
+        Institute of Physics, Academia Sinica<br>
+        Taipei, Taiwan
+      </p>
+
+      <div style="margin-top: 6%;">
+        <dd><a href="https://inspirehep.net/authors/1844728" target="_blank">INSPIRE-HEP</a></dd>
+        <dd><a href="https://github.com/Ameek94" target="_blank">GitHub</a></dd>
+        <dd><a href="cv_long.pdf" target="_blank">CV</a></dd>
+      </div>
+      <br>
+    </div>
+
+    <!-- Main Column -->
+    <div class="col-md-8 col-md-pull-4">
+
+      <!-- About / Research Interests -->
+      <div style="margin-top: 1%; text-align: justify;">
+        <p>
+          I am an ASIoP Junior Fellow at the Institute of Physics, Academia Sinica in Taipei, Taiwan.
+          Previously, I was a Postdoctoral Researcher in the Physics Department at Swansea University, UK (2023&ndash;2026).
+          My research focuses on gravitational waves, early-universe physics, dark energy, and Bayesian inference, working at the interface of theory and observation.
+        </p>
+
+        <p>
+          I develop methods to extract information from cosmological data and connect it to theoretical models.
+          My work combines traditional statistical methods with machine learning techniques&mdash;including Gaussian Process emulation and Bayesian Optimisation&mdash;to efficiently and robustly test cosmological models and guide the search for new physics. Key research areas include:
+        </p>
+
+        <ul>
+          <li>Detection and characterisation of Gravitational Waves across multiple frequency bands (nHz&ndash;kHz)</li>
+          <li>Bayesian Inference and Machine Learning for Cosmology</li>
+          <li>Early Universe Physics and Inflation</li>
+          <li>Dark Energy</li>
+        </ul>
+      </div>
+
+      <!-- Publications -->
+      <h3 id="publications" class="section-heading">Recent Publications</h3>
+      <p>
+        For a complete list of publications, see my
+        <a href="https://inspirehep.net/authors/1844728" target="_blank">INSPIRE-HEP profile</a>
+        or <a href="cv_long.pdf" target="_blank">CV</a>.
+      </p>
+
+      <div class="paper-entry">
+        <div class="paper-title">Probing Kinematic Anisotropies in the Stochastic Gravitational Wave Background with the SKA, <i>Preprint, 2026</i></div>
+        <div class="paper-author">N. M. J. Cruz, <u>A. Malhotra</u>, G. Tasinato, and I. Zavala</div>
+        <div class="paper-link">
+          <a href="https://arxiv.org/abs/2606.25845" target="_blank">[arXiv]</a>
         </div>
-    </nav>
+      </div>
 
-    <main class="container">
-        <section class="hero">
-            <h1>About Me</h1>
-            <div class="content">
-                <p>
-                    Welcome! I am a Postdoctoral Researcher in the Physics Department at Swansea University, UK. 
-                    My research focuses on gravitational waves, early-universe physics, and Bayesian inference, working at the 
-                    interface of theory and observation.
-                </p>
-                
-                <h2>Research Interests</h2>
-                <p>
-                    I develop methods to extract information from cosmological data and connect it to our theoretical models. 
-                    My work combines traditional statistical methods with novel machine learning techniques to efficiently and robustly 
-                    test the limits of our current models and guide the search for new physics. Key areas include:
-                </p>
-                <ul>
-                    <li>Detection and characterisation of Gravitational Waves across multiple frequency bands (nHz - kHz)</li>
-                    <li>Bayesian Inference and Machine Learning for Cosmology</li>
-                    <li>Early Universe Physics and Inflation</li>
-                    <li>Dark Energy</li>
-                </ul>
-
-                <!-- <h2>Current Work</h2>
-                <p>
-                    I am developing machine-learning approaches based on Bayesian Optimisation to accelerate cosmological inference, 
-                    making it possible to perform parameter estimation and model comparison 10-100 times faster than traditional methods. 
-                    I am also working on non-parametric Bayesian frameworks to reconstruct properties of the early universe from 
-                    gravitational wave observations using data from NANOGrav, LISA, and the Einstein Telescope.
-                </p> -->
-
-                <h2>Background</h2>
-                <p>
-                    I completed my PhD at the University of New South Wales, Sydney (2020-2023), focusing on probing inflationary 
-                    physics with gravitational waves under the supervision of Dr. Emanuela Dimastrogiovanni. Prior to that, I obtained 
-                    my MSc from the University of Geneva (2017-2019) and B.Tech from IIT Delhi (2013-2017).
-                </p>
-
-                <h2>Collaborations</h2>
-                <p>
-                    I am an active member of several international collaborations: LISA, Einstein Telescope,
-                    SKA, and NANOGrav.
-                </p>
-
-                <h2>Contact</h2>
-                <p>
-                    Email: ameekmalhotra@gmail.com<br>
-                    <a href="https://github.com/Ameek94" target="_blank">GitHub</a> | 
-                    <a href="https://inspirehep.net/authors/1844728?" target="_blank">INSPIRE-HEP</a>
-                </p>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <div class="container">
-            <p>&copy; 2026 Ameek Malhotra. All rights reserved.</p>
+      <div class="paper-entry">
+        <div class="paper-title">Data-Driven Discovery of a Simple Phantom-Crossing Dark Energy Parametrization, <i>Preprint, 2026</i></div>
+        <div class="paper-author">G. Borghetto, <u>A. Malhotra</u>, S. Arora, A. De Felice, S. Mukohyama, G. Tasinato, and I. Zavala</div>
+        <div class="paper-link">
+          <a href="https://arxiv.org/abs/2606.17951" target="_blank">[arXiv]</a>
         </div>
-    </footer>
+      </div>
+
+      <div class="paper-entry">
+        <div class="paper-title">Bayesian optimisation for Bayesian evidence (BOBE) &mdash; a fast and efficient likelihood emulator for model selection, <i>JCAP 07, 038 (2026)</i></div>
+        <div class="paper-author">N. Cohen, J. Hamann, and <u>A. Malhotra</u></div>
+        <div class="paper-link">
+          <a href="https://doi.org/10.1088/1475-7516/2026/07/038" target="_blank">[Journal]</a>
+          <a href="https://arxiv.org/abs/2601.11150" target="_blank">[arXiv]</a>
+          <a href="https://github.com/Ameek94/BOBE" target="_blank">[Code]</a>
+          <a href="https://pypi.org/project/BOBE/" target="_blank">[PyPI]</a>
+        </div>
+      </div>
+
+      <div class="paper-entry">
+        <div class="paper-title">Bayesian reconstruction of primordial perturbations from induced gravitational waves, <i>Phys. Rev. D 112, 123538 (2025)</i></div>
+        <div class="paper-author">A. Ghaleb, <u>A. Malhotra</u>, G. Tasinato, and I. Zavala</div>
+        <div class="paper-link">
+          <a href="https://doi.org/10.1103/n23j-5bfc" target="_blank">[Journal]</a>
+          <a href="https://arxiv.org/abs/2505.22534" target="_blank">[arXiv]</a>
+        </div>
+      </div>
+
+      <div class="paper-entry">
+        <div class="paper-title">Bounded Dark Energy, <i>Phys. Rev. D 112, 023521 (2025)</i></div>
+        <div class="paper-author">G. Borghetto, <u>A. Malhotra</u>, G. Tasinato, and I. Zavala</div>
+        <div class="paper-link">
+          <a href="https://journals.aps.org/prd/abstract/10.1103/PhysRevD.112.023521" target="_blank">[Journal]</a>
+          <a href="https://arxiv.org/abs/2503.11628" target="_blank">[arXiv]</a>
+        </div>
+      </div>
+
+      <!-- Software & Code -->
+      <h3 id="software" class="section-heading">Software &amp; Code</h3>
+
+      <div class="project-entry">
+        <div class="project-title"><strong>BOBE</strong> &mdash; <i>Bayesian Optimisation for Bayesian Evidence</i></div>
+        <div class="project-desc">
+          A machine-learning framework based on Bayesian Optimisation and Gaussian Process regression for accelerated cosmological inference. Enables parameter estimation and Bayesian evidence computation with 10&ndash;100&times; fewer likelihood evaluations than traditional MCMC or nested sampling, with direct integration into cosmological pipelines.
+        </div>
+        <div class="project-link">
+          <a href="https://github.com/Ameek94/BOBE" target="_blank">[GitHub]</a>
+          <a href="https://pypi.org/project/BOBE/" target="_blank">[PyPI]</a>
+          <a href="https://arxiv.org/abs/2601.11150" target="_blank">[Paper]</a>
+        </div>
+      </div>
+
+      <!-- <div class="project-entry">
+        <div class="project-title"><strong>Non-parametric Reconstruction Tools</strong></div>
+        <div class="project-desc">
+          Python toolkit for non-parametric Bayesian reconstruction of primordial curvature power spectra and equation-of-state evolution from scalar-induced gravitational waves, targeting NANOGrav, LISA, and the Einstein Telescope.
+        </div>
+        <div class="project-link">
+          <a href="https://github.com/Ameek94" target="_blank">[GitHub]</a>
+          <a href="https://arxiv.org/abs/2505.22534" target="_blank">[Paper]</a>
+        </div>
+      </div>
+
+      <div class="project-entry">
+        <div class="project-title"><strong>MCMC Tutorial</strong> &mdash; <i>Statistical Inference for Cosmology</i></div>
+        <div class="project-desc">
+          Lecture notes and hands-on notebooks introducing MCMC methods and statistical inference for cosmology.
+        </div>
+        <div class="project-link">
+          <a href="https://github.com/Ameek94/MCMC-tutorial" target="_blank">[GitHub]</a>
+        </div>
+      </div> -->
+
+      <!-- Employment & Education -->
+      <h3 id="background" class="section-heading">Employment &amp; Education</h3>
+
+      <strong>ASIoP Junior Fellow</strong>
+      <p>Institute of Physics, Academia Sinica, Taipei, Taiwan (2026&ndash;Present)</p>
+
+      <strong>Postdoctoral Researcher</strong>
+      <p>Physics Department, Swansea University, Swansea, UK (2023&ndash;2026)</p>
+
+      <strong>PhD in Physics</strong>
+      <p>
+        University of New South Wales, Sydney, Australia (2020&ndash;2023), supervisor: Dr. Emanuela Dimastrogiovanni<br>
+        Thesis: <i>Probing Inflationary Physics with Gravitational Waves</i> <a href="https://doi.org/10.26190/unsworks/25327" target="_blank">[Link]</a>
+      </p>
+
+      <p style="margin-top: 20px;">
+        For further details, please see my <a href="cv_long.pdf" target="_blank">CV</a>.
+      </p>
+
+    </div>
+
+  </div>
+
+  <hr class="bottom-hr">
+
+  <div style="height: 3vh;">
+    <p style="font-size: 0.9em; float: right; color: #787878;">
+      Thanks to <u><a style="color: #787878" target="_blank" href="https://mavroud.is/">Vasilios Mavroudis</a></u> for the <u><a style="color: #787878" target="_blank" href="https://github.com/mavroudisv/plain-academic">plain-academic</a></u> template and <u><a style="color: #787878" target="_blank" href="https://github.com/zhouhaoyi/website-academic">Haoyi Zhou</a></u> for the layout adaptations.
+    </p>
+  </div>
+
+</div>
+<!-- /.container -->
+
+<script src="extra.js"></script>
+
 </body>
 </html>
