@@ -58,7 +58,8 @@
 
     <!-- Sidebar (Right on desktop, Top on mobile) -->
     <div class="col-md-4 col-md-push-8">
-      <div style="font-family: Tahoma, sans-serif; font-size: 32px;"><b>Ameek Malhotra</b></div><br>
+      <img class="img-responsive profile-photo" src="myphoto.jpg" alt="Ameek Malhotra">
+      <div style="font-size: 32px;"><b>Ameek Malhotra</b></div><br>
       <p><b>ameekmalhotra [at] as.edu.tw</b></p>
       <p>
         ASIoP Junior Fellow<br>
@@ -80,14 +81,12 @@
       <!-- About / Research Interests -->
       <div style="margin-top: 1%; text-align: justify;">
         <p>
-          I am an ASIoP Junior Fellow at the Institute of Physics, Academia Sinica in Taipei, Taiwan.
+          I am an ASIoP Junior Research Fellow at the Institute of Physics, Academia Sinica in Taipei, Taiwan.
           Previously, I was a Postdoctoral Researcher in the Physics Department at Swansea University, UK (2023&ndash;2026).
-          My research focuses on gravitational waves, early-universe physics, dark energy, and Bayesian inference, working at the interface of theory and observation.
         </p>
 
         <p>
-          I develop methods to extract information from cosmological data and connect it to theoretical models.
-          My work combines traditional statistical methods with machine learning techniques&mdash;including Gaussian Process emulation and Bayesian Optimisation&mdash;to efficiently and robustly test cosmological models and guide the search for new physics. Key research areas include:
+       My main research interests are:
         </p>
 
         <ul>
@@ -153,6 +152,9 @@
 
       <!-- Software & Code -->
       <h3 id="software" class="section-heading">Software &amp; Code</h3>
+      <p>
+        For the full list of software and code, check out my <a href="https://github.com/Ameek94" target="_blank">GitHub</a>.
+      </p>
 
       <div class="project-entry">
         <div class="project-title"><strong>BOBE</strong> &mdash; <i>Bayesian Optimisation for Bayesian Evidence</i></div>
@@ -163,6 +165,16 @@
           <a href="https://github.com/Ameek94/BOBE" target="_blank">[GitHub]</a>
           <a href="https://pypi.org/project/BOBE/" target="_blank">[PyPI]</a>
           <a href="https://arxiv.org/abs/2601.11150" target="_blank">[Paper]</a>
+        </div>
+      </div>
+
+      <div class="project-entry">
+        <div class="project-title"><strong>marg_fast_slow</strong> &mdash; <i>Fast/Slow Parameter Marginalisation for Cosmological Likelihoods</i></div>
+        <div class="project-desc">
+          A JAX-powered package for numerically marginalising fast nuisance parameters out of expensive likelihoods at each slow parameter point, exposing a lower-dimensional slow-only marginal log-likelihood to samplers or emulators such as BOBE. Supports Laplace based integration with importance sampling, quadrature, and external Monte Carlo/nested samplers, and optional post-processing recovery of the joint slow+fast posterior and native Cobaya integration.
+        </div>
+        <div class="project-link">
+          <a href="https://github.com/BOBE-Sampler/marginalise_fast_slow" target="_blank">[GitHub]</a>
         </div>
       </div>
 
@@ -190,7 +202,7 @@
       <!-- Employment & Education -->
       <h3 id="background" class="section-heading">Employment &amp; Education</h3>
 
-      <strong>ASIoP Junior Fellow</strong>
+      <strong>ASIoP Junior Research Fellow</strong>
       <p>Institute of Physics, Academia Sinica, Taipei, Taiwan (2026&ndash;Present)</p>
 
       <strong>Postdoctoral Researcher</strong>

@@ -53,6 +53,14 @@ body::-webkit-scrollbar { /* WebKit */
   margin-bottom: 8px;
 }
 
+.profile-photo {
+  max-width: 240px;
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  margin-bottom: 16px;
+}
+
 #button {
   display: inline-block;
   background-color: #FF9800;
